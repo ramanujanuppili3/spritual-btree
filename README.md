@@ -15,7 +15,7 @@ The UI is an interactive binary-tree workspace. It loads a nested tree from the 
 
 ## UI scenarios
 
-![B-Tree Viewer screenshot](<attach:1>)
+![B-Tree Viewer screenshot](docs/btree-viewer.svg)
 
 The screenshot shows a binary tree with `AA7CE2` as the root:
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+  <title id="title">B-Trees Viewer / Inverter sample tree</title>
+  <desc id="description">A sample binary tree with root AA7CE2, children BFEF07 and 7D706C, and four leaves.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #171717; }
+    .heading { font-size: 30px; font-weight: 700; }
+    .caption { font-size: 19px; }
+    .value { font-size: 24px; font-weight: 600; }
+    .control { font-size: 14px; fill: #333; }
+    .edge { stroke: #353535; stroke-width: 2; fill: none; }
+    .node { stroke: #fff; stroke-width: 4; rx: 12; }
+    .field { fill: #fff; stroke: #aaa; stroke-width: 1.5; rx: 5; }
+    .button { fill: #fff; stroke: #ccc; stroke-width: 1.5; rx: 5; }
+  </style>
+  <rect width="1200" height="650" fill="#fff"/>
+  <text x="600" y="52" text-anchor="middle" class="heading">🌳 BTrees Viewer / Inverter</text>
+  <path d="M80 72H1120" stroke="#ccc" stroke-width="2"/>
+  <text x="600" y="112" text-anchor="middle" class="caption">Sample binary tree</text>
+  <!-- Branch connectors -->
+  <path class="edge" d="M600 204V242H300V282 M600 242H900V282"/>
+  <path class="edge" d="M300 382V420H160V460 M300 420H440V460 M900 382V420H760V460 M900 420H1040V460"/>
+  <!-- Root -->
+  <rect class="node" x="475" y="132" width="250" height="72" fill="#a779d7"/>
+  <rect class="field" x="487" y="144" width="226" height="48"/>
+  <text class="value" x="600" y="176" text-anchor="middle">AA7CE2</text>
+  <!-- Root controls -->
+  <g transform="translate(485 212)"><rect class="button" width="52" height="30"/><text class="control" x="26" y="20" text-anchor="middle">+L</text><rect class="button" x="60" width="52" height="30"/><text class="control" x="86" y="20" text-anchor="middle">+R</text><rect class="button" x="120" width="52" height="30"/><text class="control" x="146" y="20" text-anchor="middle">✕L</text><rect class="button" x="180" width="52" height="30"/><text class="control" x="206" y="20" text-anchor="middle">✕R</text></g>
+  <!-- Level 2 -->
+  <rect class="node" x="175" y="282" width="250" height="72" fill="#b4ec00"/>
+  <rect class="field" x="187" y="294" width="226" height="48"/><text class="value" x="300" y="326" text-anchor="middle">BFEF07</text>
+  <rect class="node" x="775" y="282" width="250" height="72" fill="#827673"/>
+  <rect class="field" x="787" y="294" width="226" height="48"/><text class="value" x="900" y="326" text-anchor="middle">7D706C</text>
+  <!-- Level 3 leaves -->
+  <rect class="node" x="45" y="460" width="230" height="72" fill="#fff"/>
+  <rect class="field" x="57" y="472" width="206" height="48"/><text class="value" x="160" y="504" text-anchor="middle">NEW</text>
+  <rect class="node" x="325" y="460" width="230" height="72" fill="#4d884b"/>
+  <rect class="field" x="337" y="472" width="206" height="48"/><text class="value" x="440" y="504" text-anchor="middle">NEW</text>
+  <rect class="node" x="645" y="460" width="230" height="72" fill="#8980ff"/>
+  <rect class="field" x="657" y="472" width="206" height="48"/><text class="value" x="760" y="504" text-anchor="middle">8A83FA</text>
+  <rect class="node" x="925" y="460" width="230" height="72" fill="#fff"/>
+  <rect class="field" x="937" y="472" width="206" height="48"/><text class="value" x="1040" y="504" text-anchor="middle">NEW</text>
+  <text class="caption" x="600" y="600" text-anchor="middle">Use +L / +R to add children; ✕L / ✕R to remove them.</text>
+</svg>
